@@ -1,0 +1,8 @@
+(* MLB for the sml-invertedindex library: the Basis library plus the
+ * inverted-index sources. Consumers reference this file.
+ *
+ * There are no vendored dependencies; the structure `InvertedIndex` is the
+ * only thing this library exports. *)
+$(SML_LIB)/basis/basis.mlb
+invertedindex.sig
+invertedindex.sml

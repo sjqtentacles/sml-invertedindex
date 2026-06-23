@@ -1,0 +1,13 @@
+(* Test executable basis: the inverted-index library plus the harness,
+   helpers, and per-feature suites. *)
+$(SML_LIB)/basis/basis.mlb
+
+../src/invertedindex.mlb
+
+harness.sml
+support.sml
+test_basic.sml
+test_boolean.sml
+test_phrase.sml
+entry.sml
+main.sml
